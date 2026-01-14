@@ -1,0 +1,42 @@
+{
+  "name": "ardor-synapse",
+  "version": "2.4.0",
+  "description": "Ardor Synapse Bridge - A lightweight JavaScript bridge for Ardor platform integration, enabling DOM inspection, console logging, and network monitoring in iframe environments",
+  "type": "module",
+  "main": "dist/synapse.js",
+  "module": "dist/synapse.js",
+  "exports": {
+    ".": "./dist/synapse.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prepare": "mkdir -p dist && cp src/synapse.js dist/synapse.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": [
+    "ardor",
+    "synapse",
+    "bridge",
+    "iframe",
+    "devtools",
+    "inspector",
+    "console",
+    "network"
+  ],
+  "author": "Ardor",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ardor-Cerebrum/ardor-synapse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ardor-Cerebrum/ardor-synapse/issues"
+  },
+  "homepage": "https://github.com/Ardor-Cerebrum/ardor-synapse#readme"
+}
